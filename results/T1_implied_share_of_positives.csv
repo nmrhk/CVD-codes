@@ -1,0 +1,21 @@
+﻿SMOTE_in_training,Model,Implied_share_of_positives
+no,Random Forest,0.5
+no,Gradient Boosting,0.4999
+no,XGBoost,0.5
+no,LightGBM,0.4999
+no,CatBoost,0.5001
+no,Extra Trees,0.5
+no,HistGradientBoosting,0.5
+no,AdaBoost,0.5
+no,Deep NN,0.5
+no,Voting Classifier,0.4999
+SMOTE,Random Forest,0.5
+SMOTE,Gradient Boosting,0.4999
+SMOTE,XGBoost,0.4997
+SMOTE,LightGBM,0.5001
+SMOTE,CatBoost,0.5002
+SMOTE,Extra Trees,0.4999
+SMOTE,HistGradientBoosting,0.4998
+SMOTE,AdaBoost,0.4999
+SMOTE,Deep NN,0.5
+SMOTE,Voting Classifier,0.5001

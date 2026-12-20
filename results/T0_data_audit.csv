@@ -1,0 +1,10 @@
+﻿Check,Value
+"CVD rows where BMI = height/weight^2 (inverted formula), share",0.9972428571428571
+"CVD rows where BMI = height/weight^2 with weight truncated to whole kg, share",1.0
+"CVD rows where BMI = weight/height^2 (correct formula), share",0.00014285714285714287
+Spearman correlation of stored and correct BMI (CVD),-0.9105957377129047
+Median stored BMI in BRFSS (ten times the true value),270.0
+HighBP: agreement with the rule in the article (>=140 or >=90),0.8646142857142857
+HighBP: agreement with >135 and >85,1.0
+"Share of positives, CVD",0.4997
+"Share of positives, BRFSS",0.09418558814254178

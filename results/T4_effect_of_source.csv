@@ -1,0 +1,11 @@
+﻿Analysis,n_test,ROC_AUC
+"Best model, all test records",31249,0.8702
+"Best model, BRFSS test records only",24308,0.8182
+"Best model, CVD test records only",6941,0.7801
+No model: data source only,31249,0.7316
+Predicting the source from the 9 features,31249,1.0
+"Trained on BRFSS, tested on BRFSS",24308,0.8186
+"Trained on BRFSS, tested on CVD",6941,0.7344
+"Trained on CVD, tested on CVD",6941,0.7822
+"Trained on CVD, tested on BRFSS",24308,0.753
+Sensitivity: equal resolution of age and BMI (CatBoost),31249,0.7737

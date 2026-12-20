@@ -1,0 +1,11 @@
+﻿Model,Settings,Test_source,AUC_trained_on_merged,AUC_trained_on_same_source,AUC_trained_on_other_source,Merged_minus_same_source,Merged_minus_same_source_CI95,Merged_minus_other_source,Merged_minus_other_source_CI95
+Gradient Boosting,"200 trees, learning rate 0.2",BRFSS,0.8182,0.8185,0.7489,-0.0003,"[-0.0019, 0.0011]",0.0693,"[0.0622, 0.0765]"
+Gradient Boosting,"200 trees, learning rate 0.2",CVD dataset,0.7801,0.7815,0.7339,-0.0015,"[-0.0041, 0.0011]",0.0462,"[0.0395, 0.0529]"
+XGBoost,"100 trees, learning rate 0.1",BRFSS,0.8182,0.8184,0.7438,-0.0002,"[-0.0015, 0.0011]",0.0745,"[0.0671, 0.0822]"
+XGBoost,"100 trees, learning rate 0.1",CVD dataset,0.7822,0.7827,0.7397,-0.0004,"[-0.0030, 0.0020]",0.0425,"[0.0360, 0.0491]"
+LightGBM,"100 trees, learning rate 0.1",BRFSS,0.8193,0.8195,0.7585,-0.0001,"[-0.0015, 0.0013]",0.0608,"[0.0537, 0.0677]"
+LightGBM,"100 trees, learning rate 0.1",CVD dataset,0.78,0.7814,0.7297,-0.0014,"[-0.0049, 0.0018]",0.0503,"[0.0426, 0.0581]"
+CatBoost,"100 iterations, learning rate 0.2",BRFSS,0.8179,0.8195,0.7462,-0.0016,"[-0.0032, -0.0001]",0.0717,"[0.0643, 0.0785]"
+CatBoost,"100 iterations, learning rate 0.2",CVD dataset,0.7785,0.7833,0.7359,-0.0048,"[-0.0077, -0.0023]",0.0426,"[0.0358, 0.0493]"
+CatBoost,"300 iterations, learning rate 0.1",BRFSS,0.8193,0.8186,0.753,0.0007,"[-0.0007, 0.0021]",0.0663,"[0.0589, 0.0735]"
+CatBoost,"300 iterations, learning rate 0.1",CVD dataset,0.7811,0.7822,0.7344,-0.0011,"[-0.0035, 0.0011]",0.0467,"[0.0399, 0.0536]"
